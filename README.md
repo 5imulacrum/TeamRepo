@@ -1,2 +1,3 @@
 # TeamRepo
-Assignment - Git Practice for CS 3354    Practice 3
+Assignment - Git Practice for CS 3354    
+  #Practice 3
